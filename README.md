@@ -16,3 +16,13 @@ It was classified as Support in one run and Back Office in the other.
 - Add a rule that login problems go to Support, even if billing is mentioned
 - Notify the responsible team by email
 - Handle errors if the AI or Google Sheets is unavailable
+
+
+
+## Weekly report
+A second workflow reads the sheet, keeps the last 7 days, counts
+enquiries by category, has AI summarise the counts and emails the result.
+
+Schedule → Google Sheets → Filter → Summarize → Aggregate → AI → Gmail
+
+Scheduled for Mondays at 9:00; tested manually with test data.
